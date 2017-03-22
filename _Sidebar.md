@@ -1,2 +1,1 @@
-### Install with Bower
-`bower install --save capetang`
+- [Home](https://github.com/rezkyatinnov/capetangjs/wiki)
